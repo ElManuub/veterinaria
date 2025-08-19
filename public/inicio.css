@@ -1,0 +1,25 @@
+body{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/*navegation*/
+.navegation{
+  display: flex;
+  flex-direction: row-reverse;
+  background: rgb(62, 62, 62);
+  height: 10vh;
+}
+
+.btn-head{
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+  font-size: larger;
+ /* padding: 5px;*/
+  border-radius: 10px;
+}
+.btn-head:hover{
+  background: #fff;
+  color: black;
+}

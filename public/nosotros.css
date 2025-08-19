@@ -1,0 +1,197 @@
+/* Reset CSS */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styles */
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+    color: #333;
+    overflow-x: hidden;
+    /* Prevent horizontal scrolling */
+}
+
+/* Header styles */
+.navegation-vet {
+    background-color: #4CAF50;
+    /* Green */
+    color: #fff;
+    padding: 10px 15px;
+    text-align: center;
+    position:fixed;
+    width: 100%;
+    z-index: 1000;
+    display: flex;
+}
+
+.container-nav {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.navegation-vet h1 {
+    margin: 0;
+    font-size: 2.8em;
+    color: #333;
+    font-weight: bold;
+    width:auto;
+}
+
+.name{
+    margin: auto;
+    width: 200px;
+}
+
+.menu-responsivo{
+    display: none;
+}
+
+.navegation-vet nav {
+    margin-top: 20px;
+}
+
+.navegation-vet nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navegation-vet nav ul li {
+    display: inline;
+    margin-right: 10px;
+}
+
+.navegation-vet nav ul li:last-child {
+    margin-right: 0;
+}
+
+.navegation-vet nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    font-weight: bolder;
+}
+
+.navegation-vet nav ul li a:hover {
+    color: #f0f0f0;
+    transform: scale(2.5);
+    /* Lighter shade of white */
+}
+
+/* Main content styles */
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+
+.container h2 {
+    text-align: center;
+}
+
+
+
+/* Footer styles */
+footer {
+    background-color: #4CAF50;
+    /* Yellow */
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    margin-top: 100px;
+}
+
+/* Advanced animations */
+@keyframes slideInFromLeft {
+    0% {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.animated-section {
+    animation: slideInFromLeft 1s ease;
+}
+
+/* Parallax effect */
+.parallax {
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 500px;
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Hover effects */
+.hover-effect {
+    transition: transform 0.3s ease;
+}
+
+.hover-effect:hover {
+    transform: scale(1.05);
+}
+
+
+/* Responsive styles */
+@media (max-width: 530px) {
+
+    header{
+        padding-bottom: 50px;
+    }
+
+    header h1 {
+        font-size: 2em;
+    }
+
+    section {
+        padding: 30px;
+    }
+
+    .navegacion ul {
+        flex-direction: column; /* Cambia la dirección a columna en pantallas pequeñas */
+        align-items: stretch;
+      }
+    
+      .navegacion ul li {
+        margin: 5px 0; /* Ajusta el margen para una mejor separación en columnas */
+      }
+    
+      .navegacion ul li a {
+        text-align: center; /* Centra el texto */
+      }
+
+    .menu-responsivo{
+        display:block;
+        position: absolute;
+        top: 120px;
+    }
+
+    .menu-responsivo:hover{
+        cursor: pointer;
+    }
+   
+}
+
+@media (max-width: 480px) {
+    main{
+        width: 100%;
+        max-width: 100%;
+    }
+    
+}
